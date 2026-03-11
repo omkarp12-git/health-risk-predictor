@@ -22,3 +22,12 @@ This system utilizes Machine Learning models (Random Forest) to analyze patient 
    git clone https://github.com/omkarp12-git/health-risk-predictor.git
    cd health-risk-predictor
    pip install -r requirements.txt
+
+**Train Models:**   
+python training/train_diabetes.py
+python training/train_heart.py
+python training/train_liver.py
+
+**Run Application:**
+Terminal 1 (Backend): python backend/app.py
+Terminal 2 (Frontend): streamlit run frontend/streamlit_app.py
